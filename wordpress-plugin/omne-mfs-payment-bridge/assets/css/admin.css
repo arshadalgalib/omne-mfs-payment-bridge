@@ -1,0 +1,5 @@
+.omne-mfs-cards{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+.omne-mfs-card{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:16px;min-width:140px}
+.omne-mfs-card strong{display:block;font-size:24px;line-height:1.2}
+.omne-mfs-card span{color:#50575e}
+.omne-mfs-checkout{background:#f6f7f7;border:1px solid #dcdcde;padding:12px;border-radius:4px}

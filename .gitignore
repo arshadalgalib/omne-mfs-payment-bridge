@@ -1,0 +1,8 @@
+# Build outputs / local files
+*.zip
+local.properties
+*.iml
+.idea/
+build/
+app/build/
+gradle-wrapper.jar
